@@ -37,6 +37,7 @@ I am **Quách Hữu Khang**, a Software Engineering student at **FPT University*
 | 6 | UX (User Experience) Capstone | University of Michigan | Jan 2026 | [PDF](pdf/UX_User_Experience_Capstone.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/X6FKFNWR6MEW) |
 
 </details>
+
 ### 2. Project Management Principles and Practices (Specialization)
 > **Issuer:** University of California, Irvine · **Completed:** Sep 2025 · **Certificate:** [PDF](pdf/Project_Management_Principles_and_Practices_Specialization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/CKYWNBOD6WCV)
 
@@ -51,6 +52,7 @@ I am **Quách Hữu Khang**, a Software Engineering student at **FPT University*
 | 4 | Project Management Project | University of California, Irvine | Sep 2025 | [PDF](pdf/Project_Management_Project.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/ESJGBAZ0VKD4) |
 
 </details>
+
 ### 3. CertNexus Certified Ethical Emerging Technologist (Professional Certificate)
 > **Issuer:** CertNexus · **Completed:** Feb 2025 · **Certificate:** [PDF](pdf/CertNexus_Certified_Ethical_Emerging_Technologist_Professional_Certificate.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/QNQUI192H4R8)
 
@@ -67,6 +69,7 @@ I am **Quách Hữu Khang**, a Software Engineering student at **FPT University*
 | 6 | Preparing for Your CertNexus Certification Exam | CertNexus | Feb 2025 | [PDF](pdf/Preparing_for_Your_CertNexus_Certification_Exam.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/4UE9LJYHRP40) |
 
 </details>
+
 ### 4. Software Development Lifecycle (Specialization)
 > **Issuer:** University of Minnesota · **Completed:** Oct 2024 · **Certificate:** [PDF](pdf/Software_Development_Lifecycle_Specialization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/ZEDJKDQBBHOJ)
 
@@ -81,6 +84,7 @@ I am **Quách Hữu Khang**, a Software Engineering student at **FPT University*
 | 4 | Engineering Practices for Building Quality Software | University of Minnesota | Oct 2024 | [PDF](pdf/Engineering_Practices_for_Building_Quality_Software.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/UMN88J08T5CT) |
 
 </details>
+
 ### 5. Java FullStack Developer (Specialization)
 > **Issuer:** Board Infinity · **Completed:** Oct 2024 · **Certificate:** [PDF](pdf/Java_FullStack_Developer_Specialization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/CEI9Q69J2FXU)
 
@@ -94,6 +98,7 @@ I am **Quách Hữu Khang**, a Software Engineering student at **FPT University*
 | 3 | Frontend for Java Full Stack Development | Board Infinity | Oct 2024 | [PDF](pdf/Frontend_for_Java_Full_Stack_Development.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/694INWIE9KIH) |
 
 </details>
+
 ### 6. Web Design for Everybody: Basics of Web Development & Coding (Specialization)
 > **Issuer:** University of Michigan · **Completed:** Jul 2024 · **Certificate:** [PDF](pdf/Web_Design_for_Everybody_Basics_of_Web_Development_Coding_Specialization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/MMTU6B4XB4WW)
 
@@ -109,6 +114,7 @@ I am **Quách Hữu Khang**, a Software Engineering student at **FPT University*
 | 5 | Web Design for Everybody Capstone | University of Michigan | Jul 2024 | [PDF](pdf/Web_Design_for_Everybody_Capstone.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/NEKP5HGAF64E) |
 
 </details>
+
 ### 7. Java Testing (Specialization)
 > **Issuer:** LearnQuest · **Completed:** May 2024 · **Certificate:** [PDF](pdf/Java_Testing_Specialization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/UQVU5HE2RZR3)
 
@@ -123,6 +129,7 @@ I am **Quách Hữu Khang**, a Software Engineering student at **FPT University*
 | 4 | Parameterized and Dynamic Testing in JUnit | LearnQuest | May 2024 | [PDF](pdf/Parameterized_and_Dynamic_Testing_in_JUnit.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/43EJTNHUCH7V) |
 
 </details>
+
 ### 8. Academic Skills for University Success (Specialization)
 > **Issuer:** The University of Sydney · **Completed:** Jun 2023 · **Certificate:** [PDF](pdf/Academic_Skills_for_University_Success_Specialization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/HL287J6CDAXY)
 
