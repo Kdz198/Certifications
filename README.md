@@ -4,15 +4,17 @@ Welcome to my **Certifications Repository**! This repository archives all of my 
 
 I am **Quách Hữu Khang**, a Software Engineering student at **FPT University**.
 
-![Total Certificates](https://img.shields.io/badge/Total_Certificates-60-blue?style=flat-square)
+![Total Certificates](https://img.shields.io/badge/Total_Certificates-63-blue?style=flat-square)
 ![Specializations](https://img.shields.io/badge/Specializations-8-0056D2?style=flat-square&logo=coursera&logoColor=white)
 ![Coursera Courses](https://img.shields.io/badge/Coursera_Courses-51-0056D2?style=flat-square&logo=coursera&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Cisco-1-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![FPT University](https://img.shields.io/badge/FPT_University-3-F37021?style=flat-square)
 
 ## Table of Contents
 - [Specializations & Professional Certificates (8 Programs · 37 Courses)](#specializations--professional-certificates)
 - [Standalone Courses by Topic (14 Courses)](#standalone-courses-by-topic)
 - [Networking — Cisco (1)](#networking--cisco)
+- [Academic Achievements & Internship — FPT University (3)](#academic-achievements--internship--fpt-university)
 - [Contact](#contact)
 
 ---
@@ -175,6 +177,16 @@ I am **Quách Hữu Khang**, a Software Engineering student at **FPT University*
 | # | Certificate | Issuer | Completed | Links |
 | :-: | :--- | :--- | :---: | :---: |
 | 1 | **Introduction to Networks** | Cisco Networking Academy | Jan 2024 | [PDF](pdf/Cisco_Introduction_to_Networks.pdf) |
+
+---
+
+## Academic Achievements & Internship — FPT University
+
+| # | Certificate | Details | Issued | Links |
+| :-: | :--- | :--- | :---: | :---: |
+| 1 | **Honorable Student of Trimester (Spring 2026)** | Certificate of Merit · Decision No. `786/QĐ-ĐHFPT` | Jun 2026 | [PDF](pdf/FPT_Honorable_Student_Spring_2026.pdf) |
+| 2 | **On The Job Training (OJT)** | FPT Software Ho Chi Minh Co., Ltd. (May – Sep 2025) · Decision No. `1387/QĐ-ĐHFPT` | Dec 2025 | [PDF](pdf/FPT_On_The_Job_Training_FPT_Software_2025.pdf) |
+| 3 | **Honorable Student of Trimester (Summer 2024)** | Certificate of Merit · Decision No. `1262/QĐ-ĐHFPT` | Nov 2024 | [PDF](pdf/FPT_Honorable_Student_Summer_2024.pdf) |
 
 ---
 
