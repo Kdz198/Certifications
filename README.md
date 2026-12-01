@@ -21,131 +21,16 @@ I am **Quách Hữu Khang**, a Software Engineering student at **FPT University*
 
 ## Specializations & Professional Certificates
 
-### 1. User Experience Research and Design (Specialization)
-> **Issuer:** University of Michigan · **Completed:** Jan 2026 · **Certificate:** [PDF](pdf/User_Experience_Research_and_Design_Specialization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/MYHLB4O8YZ1Y)
-
-<details>
-<summary>Included Courses (6)</summary>
-
-| # | Course | Issuer | Completed | Links |
-| :-: | :--- | :--- | :---: | :---: |
-| 1 | Introduction to User Experience Principles and Processes | University of Michigan | Jan 2026 | [PDF](pdf/Introduction_to_User_Experience_Principles_and_Processes.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/TWLNF9QD3VZA) |
-| 2 | Understanding User Needs | University of Michigan | Jan 2026 | [PDF](pdf/Understanding_User_Needs.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/H65CC9AR98BH) |
-| 3 | Evaluating Designs with Users | University of Michigan | Jan 2026 | [PDF](pdf/Evaluating_Designs_with_Users.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/5L1LFK33BGRN) |
-| 4 | UX Design: From Concept to Prototype | University of Michigan | Jan 2026 | [PDF](pdf/UX_Design_From_Concept_to_Prototype.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/IKP05W38R0LR) |
-| 5 | UX Research at Scale: Surveys, Analytics, Online Testing | University of Michigan | Jan 2026 | [PDF](pdf/UX_Research_at_Scale_Surveys_Analytics_Online_Testing.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/019UR356SYJV) |
-| 6 | UX (User Experience) Capstone | University of Michigan | Jan 2026 | [PDF](pdf/UX_User_Experience_Capstone.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/X6FKFNWR6MEW) |
-
-</details>
-
-### 2. Project Management Principles and Practices (Specialization)
-> **Issuer:** University of California, Irvine · **Completed:** Sep 2025 · **Certificate:** [PDF](pdf/Project_Management_Principles_and_Practices_Specialization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/CKYWNBOD6WCV)
-
-<details>
-<summary>Included Courses (4)</summary>
-
-| # | Course | Issuer | Completed | Links |
-| :-: | :--- | :--- | :---: | :---: |
-| 1 | Initiating and Planning Projects | University of California, Irvine | Sep 2025 | [PDF](pdf/Initiating_and_Planning_Projects.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/U4XI9Z8QG906) |
-| 2 | Budgeting and Scheduling Projects | University of California, Irvine | Sep 2025 | [PDF](pdf/Budgeting_and_Scheduling_Projects.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/VMM2V3WXFFQ3) |
-| 3 | Managing Project Risks and Changes | University of California, Irvine | Sep 2025 | [PDF](pdf/Managing_Project_Risks_and_Changes.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/OUTWG8ENGRDA) |
-| 4 | Project Management Project | University of California, Irvine | Sep 2025 | [PDF](pdf/Project_Management_Project.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/ESJGBAZ0VKD4) |
-
-</details>
-
-### 3. CertNexus Certified Ethical Emerging Technologist (Professional Certificate)
-> **Issuer:** CertNexus · **Completed:** Feb 2025 · **Certificate:** [PDF](pdf/CertNexus_Certified_Ethical_Emerging_Technologist_Professional_Certificate.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/QNQUI192H4R8)
-
-<details>
-<summary>Included Courses (6)</summary>
-
-| # | Course | Issuer | Completed | Links |
-| :-: | :--- | :--- | :---: | :---: |
-| 1 | Promote the Ethical Use of Data-Driven Technologies | CertNexus | Feb 2025 | [PDF](pdf/Promote_the_Ethical_Use_of_Data_Driven_Technologies.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/QIRQ4F0WCI7C) |
-| 2 | Turn Ethical Frameworks into Actionable Steps | CertNexus | Feb 2025 | [PDF](pdf/Turn_Ethical_Frameworks_into_Actionable_Steps.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/XEP9Z4O30WCG) |
-| 3 | Detect and Mitigate Ethical Risks | CertNexus | Feb 2025 | [PDF](pdf/Detect_and_Mitigate_Ethical_Risks.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/7L7OY9RCJ2OQ) |
-| 4 | Communicate Effectively about Ethical Challenges in Data-Driven Technologies | CertNexus | Feb 2025 | [PDF](pdf/Communicate_Effectively_about_Ethical_Challenges_in_Data_Driven_Technologies.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/LRBNJIHULN19) |
-| 5 | Create and Lead an Ethical Data-Driven Organization | CertNexus | Feb 2025 | [PDF](pdf/Create_and_Lead_an_Ethical_Data_Driven_Organization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/DYUKX7AP3YMM) |
-| 6 | Preparing for Your CertNexus Certification Exam | CertNexus | Feb 2025 | [PDF](pdf/Preparing_for_Your_CertNexus_Certification_Exam.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/4UE9LJYHRP40) |
-
-</details>
-
-### 4. Software Development Lifecycle (Specialization)
-> **Issuer:** University of Minnesota · **Completed:** Oct 2024 · **Certificate:** [PDF](pdf/Software_Development_Lifecycle_Specialization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/ZEDJKDQBBHOJ)
-
-<details>
-<summary>Included Courses (4)</summary>
-
-| # | Course | Issuer | Completed | Links |
-| :-: | :--- | :--- | :---: | :---: |
-| 1 | Software Development Processes and Methodologies | University of Minnesota | Sep 2024 | [PDF](pdf/Software_Development_Processes_and_Methodologies.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/A955H7X44P20) |
-| 2 | Agile Software Development | University of Minnesota | Oct 2024 | [PDF](pdf/Agile_Software_Development.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/0J9U3AY32U6Q) |
-| 3 | Lean Software Development | University of Minnesota | Oct 2024 | [PDF](pdf/Lean_Software_Development.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/WXO7OFXOCXEF) |
-| 4 | Engineering Practices for Building Quality Software | University of Minnesota | Oct 2024 | [PDF](pdf/Engineering_Practices_for_Building_Quality_Software.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/UMN88J08T5CT) |
-
-</details>
-
-### 5. Java FullStack Developer (Specialization)
-> **Issuer:** Board Infinity · **Completed:** Oct 2024 · **Certificate:** [PDF](pdf/Java_FullStack_Developer_Specialization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/CEI9Q69J2FXU)
-
-<details>
-<summary>Included Courses (3)</summary>
-
-| # | Course | Issuer | Completed | Links |
-| :-: | :--- | :--- | :---: | :---: |
-| 1 | Fundamentals of Java Programming | Board Infinity | Oct 2024 | [PDF](pdf/Fundamentals_of_Java_Programming.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/7FTAT1MDX5HA) |
-| 2 | Data Structures & Backend with Java | Board Infinity | Oct 2024 | [PDF](pdf/Data_Structures_Backend_with_Java.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/EQ6YSHNF79X1) |
-| 3 | Frontend for Java Full Stack Development | Board Infinity | Oct 2024 | [PDF](pdf/Frontend_for_Java_Full_Stack_Development.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/694INWIE9KIH) |
-
-</details>
-
-### 6. Web Design for Everybody: Basics of Web Development & Coding (Specialization)
-> **Issuer:** University of Michigan · **Completed:** Jul 2024 · **Certificate:** [PDF](pdf/Web_Design_for_Everybody_Basics_of_Web_Development_Coding_Specialization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/MMTU6B4XB4WW)
-
-<details>
-<summary>Included Courses (5)</summary>
-
-| # | Course | Issuer | Completed | Links |
-| :-: | :--- | :--- | :---: | :---: |
-| 1 | Introduction to HTML5 | University of Michigan | May 2024 | [PDF](pdf/Introduction_to_HTML5.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/2T2844GNJ67U) |
-| 2 | Introduction to CSS3 | University of Michigan | Jun 2024 | [PDF](pdf/Introduction_to_CSS3.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/F4XUFP8H8G3Z) |
-| 3 | Interactivity with JavaScript | University of Michigan | Jun 2024 | [PDF](pdf/Interactivity_with_JavaScript.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/RP4KMZM4VRWN) |
-| 4 | Advanced Styling with Responsive Design | University of Michigan | Jul 2024 | [PDF](pdf/Advanced_Styling_with_Responsive_Design.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/7GZSNJ82HZQZ) |
-| 5 | Web Design for Everybody Capstone | University of Michigan | Jul 2024 | [PDF](pdf/Web_Design_for_Everybody_Capstone.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/NEKP5HGAF64E) |
-
-</details>
-
-### 7. Java Testing (Specialization)
-> **Issuer:** LearnQuest · **Completed:** May 2024 · **Certificate:** [PDF](pdf/Java_Testing_Specialization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/UQVU5HE2RZR3)
-
-<details>
-<summary>Included Courses (4)</summary>
-
-| # | Course | Issuer | Completed | Links |
-| :-: | :--- | :--- | :---: | :---: |
-| 1 | Overview of JUnit Testing | LearnQuest | May 2024 | [PDF](pdf/Overview_of_JUnit_Testing.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/N74YKXHP5ES9) |
-| 2 | Mocking with JUnit | LearnQuest | May 2024 | [PDF](pdf/Mocking_with_JUnit.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/8XPYRRC69KEL) |
-| 3 | Java Testing: An Introduction to TDD | LearnQuest | May 2024 | [PDF](pdf/Java_Testing_An_Introduction_to_TDD.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/LBLZG3EJ746L) |
-| 4 | Parameterized and Dynamic Testing in JUnit | LearnQuest | May 2024 | [PDF](pdf/Parameterized_and_Dynamic_Testing_in_JUnit.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/43EJTNHUCH7V) |
-
-</details>
-
-### 8. Academic Skills for University Success (Specialization)
-> **Issuer:** The University of Sydney · **Completed:** Jun 2023 · **Certificate:** [PDF](pdf/Academic_Skills_for_University_Success_Specialization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/HL287J6CDAXY)
-
-<details>
-<summary>Included Courses (5)</summary>
-
-| # | Course | Issuer | Completed | Links |
-| :-: | :--- | :--- | :---: | :---: |
-| 1 | Information & Digital Literacy for University Success | The University of Sydney | Jun 2023 | [PDF](pdf/Information_Digital_Literacy_for_University_Success.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/L4FDAULTDQ7Z) |
-| 2 | Problem-Solving Skills for University Success | The University of Sydney | Jun 2023 | [PDF](pdf/Problem_Solving_Skills_for_University_Success.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/HYT8VQJRFXNG) |
-| 3 | Critical Thinking Skills for University Success | The University of Sydney | Jun 2023 | [PDF](pdf/Critical_Thinking_Skills_for_University_Success.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/SPCQKXWCHT5P) |
-| 4 | Communication Skills for University Success | The University of Sydney | Jun 2023 | [PDF](pdf/Communication_Skills_for_University_Success.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/YMG4VGGK6XNG) |
-| 5 | Academic Skills for University Success: Capstone | The University of Sydney | Jun 2023 | [PDF](pdf/Academic_Skills_for_University_Success_Capstone.pdf) · [Verify](https://www.coursera.org/account/accomplishments/verify/X7FUEHYT7E7P) |
-
-</details>
-
+| # | Specialization / Professional Certificate | Issuer | Completed | Certificate | Included Courses |
+| :-: | :--- | :--- | :---: | :---: | :--- |
+| 1 | **User Experience Research and Design (Specialization)** | University of Michigan | Jan 2026 | [PDF](pdf/User_Experience_Research_and_Design_Specialization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/MYHLB4O8YZ1Y) | <details><summary>6 courses</summary><ol><li><b>Introduction to User Experience Principles and Processes</b> (Jan 2026) — <a href="pdf/Introduction_to_User_Experience_Principles_and_Processes.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/TWLNF9QD3VZA">Verify</a></li><li><b>Understanding User Needs</b> (Jan 2026) — <a href="pdf/Understanding_User_Needs.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/H65CC9AR98BH">Verify</a></li><li><b>Evaluating Designs with Users</b> (Jan 2026) — <a href="pdf/Evaluating_Designs_with_Users.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/5L1LFK33BGRN">Verify</a></li><li><b>UX Design: From Concept to Prototype</b> (Jan 2026) — <a href="pdf/UX_Design_From_Concept_to_Prototype.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/IKP05W38R0LR">Verify</a></li><li><b>UX Research at Scale: Surveys, Analytics, Online Testing</b> (Jan 2026) — <a href="pdf/UX_Research_at_Scale_Surveys_Analytics_Online_Testing.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/019UR356SYJV">Verify</a></li><li><b>UX (User Experience) Capstone</b> (Jan 2026) — <a href="pdf/UX_User_Experience_Capstone.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/X6FKFNWR6MEW">Verify</a></li></ol></details> |
+| 2 | **Project Management Principles and Practices (Specialization)** | University of California, Irvine | Sep 2025 | [PDF](pdf/Project_Management_Principles_and_Practices_Specialization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/CKYWNBOD6WCV) | <details><summary>4 courses</summary><ol><li><b>Initiating and Planning Projects</b> (Sep 2025) — <a href="pdf/Initiating_and_Planning_Projects.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/U4XI9Z8QG906">Verify</a></li><li><b>Budgeting and Scheduling Projects</b> (Sep 2025) — <a href="pdf/Budgeting_and_Scheduling_Projects.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/VMM2V3WXFFQ3">Verify</a></li><li><b>Managing Project Risks and Changes</b> (Sep 2025) — <a href="pdf/Managing_Project_Risks_and_Changes.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/OUTWG8ENGRDA">Verify</a></li><li><b>Project Management Project</b> (Sep 2025) — <a href="pdf/Project_Management_Project.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/ESJGBAZ0VKD4">Verify</a></li></ol></details> |
+| 3 | **CertNexus Certified Ethical Emerging Technologist (Professional Certificate)** | CertNexus | Feb 2025 | [PDF](pdf/CertNexus_Certified_Ethical_Emerging_Technologist_Professional_Certificate.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/QNQUI192H4R8) | <details><summary>6 courses</summary><ol><li><b>Promote the Ethical Use of Data-Driven Technologies</b> (Feb 2025) — <a href="pdf/Promote_the_Ethical_Use_of_Data_Driven_Technologies.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/QIRQ4F0WCI7C">Verify</a></li><li><b>Turn Ethical Frameworks into Actionable Steps</b> (Feb 2025) — <a href="pdf/Turn_Ethical_Frameworks_into_Actionable_Steps.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/XEP9Z4O30WCG">Verify</a></li><li><b>Detect and Mitigate Ethical Risks</b> (Feb 2025) — <a href="pdf/Detect_and_Mitigate_Ethical_Risks.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/7L7OY9RCJ2OQ">Verify</a></li><li><b>Communicate Effectively about Ethical Challenges in Data-Driven Technologies</b> (Feb 2025) — <a href="pdf/Communicate_Effectively_about_Ethical_Challenges_in_Data_Driven_Technologies.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/LRBNJIHULN19">Verify</a></li><li><b>Create and Lead an Ethical Data-Driven Organization</b> (Feb 2025) — <a href="pdf/Create_and_Lead_an_Ethical_Data_Driven_Organization.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/DYUKX7AP3YMM">Verify</a></li><li><b>Preparing for Your CertNexus Certification Exam</b> (Feb 2025) — <a href="pdf/Preparing_for_Your_CertNexus_Certification_Exam.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/4UE9LJYHRP40">Verify</a></li></ol></details> |
+| 4 | **Software Development Lifecycle (Specialization)** | University of Minnesota | Oct 2024 | [PDF](pdf/Software_Development_Lifecycle_Specialization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/ZEDJKDQBBHOJ) | <details><summary>4 courses</summary><ol><li><b>Software Development Processes and Methodologies</b> (Sep 2024) — <a href="pdf/Software_Development_Processes_and_Methodologies.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/A955H7X44P20">Verify</a></li><li><b>Agile Software Development</b> (Oct 2024) — <a href="pdf/Agile_Software_Development.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/0J9U3AY32U6Q">Verify</a></li><li><b>Lean Software Development</b> (Oct 2024) — <a href="pdf/Lean_Software_Development.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/WXO7OFXOCXEF">Verify</a></li><li><b>Engineering Practices for Building Quality Software</b> (Oct 2024) — <a href="pdf/Engineering_Practices_for_Building_Quality_Software.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/UMN88J08T5CT">Verify</a></li></ol></details> |
+| 5 | **Java FullStack Developer (Specialization)** | Board Infinity | Oct 2024 | [PDF](pdf/Java_FullStack_Developer_Specialization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/CEI9Q69J2FXU) | <details><summary>3 courses</summary><ol><li><b>Fundamentals of Java Programming</b> (Oct 2024) — <a href="pdf/Fundamentals_of_Java_Programming.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/7FTAT1MDX5HA">Verify</a></li><li><b>Data Structures & Backend with Java</b> (Oct 2024) — <a href="pdf/Data_Structures_Backend_with_Java.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/EQ6YSHNF79X1">Verify</a></li><li><b>Frontend for Java Full Stack Development</b> (Oct 2024) — <a href="pdf/Frontend_for_Java_Full_Stack_Development.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/694INWIE9KIH">Verify</a></li></ol></details> |
+| 6 | **Web Design for Everybody: Basics of Web Development & Coding (Specialization)** | University of Michigan | Jul 2024 | [PDF](pdf/Web_Design_for_Everybody_Basics_of_Web_Development_Coding_Specialization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/MMTU6B4XB4WW) | <details><summary>5 courses</summary><ol><li><b>Introduction to HTML5</b> (May 2024) — <a href="pdf/Introduction_to_HTML5.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/2T2844GNJ67U">Verify</a></li><li><b>Introduction to CSS3</b> (Jun 2024) — <a href="pdf/Introduction_to_CSS3.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/F4XUFP8H8G3Z">Verify</a></li><li><b>Interactivity with JavaScript</b> (Jun 2024) — <a href="pdf/Interactivity_with_JavaScript.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/RP4KMZM4VRWN">Verify</a></li><li><b>Advanced Styling with Responsive Design</b> (Jul 2024) — <a href="pdf/Advanced_Styling_with_Responsive_Design.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/7GZSNJ82HZQZ">Verify</a></li><li><b>Web Design for Everybody Capstone</b> (Jul 2024) — <a href="pdf/Web_Design_for_Everybody_Capstone.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/NEKP5HGAF64E">Verify</a></li></ol></details> |
+| 7 | **Java Testing (Specialization)** | LearnQuest | May 2024 | [PDF](pdf/Java_Testing_Specialization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/UQVU5HE2RZR3) | <details><summary>4 courses</summary><ol><li><b>Overview of JUnit Testing</b> (May 2024) — <a href="pdf/Overview_of_JUnit_Testing.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/N74YKXHP5ES9">Verify</a></li><li><b>Mocking with JUnit</b> (May 2024) — <a href="pdf/Mocking_with_JUnit.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/8XPYRRC69KEL">Verify</a></li><li><b>Java Testing: An Introduction to TDD</b> (May 2024) — <a href="pdf/Java_Testing_An_Introduction_to_TDD.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/LBLZG3EJ746L">Verify</a></li><li><b>Parameterized and Dynamic Testing in JUnit</b> (May 2024) — <a href="pdf/Parameterized_and_Dynamic_Testing_in_JUnit.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/43EJTNHUCH7V">Verify</a></li></ol></details> |
+| 8 | **Academic Skills for University Success (Specialization)** | The University of Sydney | Jun 2023 | [PDF](pdf/Academic_Skills_for_University_Success_Specialization.pdf) · [Verify](https://www.coursera.org/account/accomplishments/specialization/HL287J6CDAXY) | <details><summary>5 courses</summary><ol><li><b>Information & Digital Literacy for University Success</b> (Jun 2023) — <a href="pdf/Information_Digital_Literacy_for_University_Success.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/L4FDAULTDQ7Z">Verify</a></li><li><b>Problem-Solving Skills for University Success</b> (Jun 2023) — <a href="pdf/Problem_Solving_Skills_for_University_Success.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/HYT8VQJRFXNG">Verify</a></li><li><b>Critical Thinking Skills for University Success</b> (Jun 2023) — <a href="pdf/Critical_Thinking_Skills_for_University_Success.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/SPCQKXWCHT5P">Verify</a></li><li><b>Communication Skills for University Success</b> (Jun 2023) — <a href="pdf/Communication_Skills_for_University_Success.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/YMG4VGGK6XNG">Verify</a></li><li><b>Academic Skills for University Success: Capstone</b> (Jun 2023) — <a href="pdf/Academic_Skills_for_University_Success_Capstone.pdf">PDF</a> · <a href="https://www.coursera.org/account/accomplishments/verify/X7FUEHYT7E7P">Verify</a></li></ol></details> |
 ---
 
 ## Standalone Courses by Topic
